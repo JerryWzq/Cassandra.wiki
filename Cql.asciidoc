@@ -1,2 +1,6 @@
 1.删除整张表的数据（不删除表结构）
  truncate tablename
+2.执行cql文件
+ ./cqlsh 127.0.0.1 -ucassandra -pcassandra -f a.cql
+3.执行cql语句并将查询数据输出到文件
+./cqlsh 127.0.0.1 -ucassandra -pcassandra -f a.cql > aa.txt
